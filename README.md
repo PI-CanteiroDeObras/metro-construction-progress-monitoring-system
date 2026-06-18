@@ -204,27 +204,6 @@ The YOLOv8 model training pipeline creates and optimizes the computer vision mod
 **Repository Link**:
 - [Train YOLO Model](https://github.com/PI-CanteiroDeObras/train-yolo-model)
 
-## Screenshots
-
-### Customer Interface
-
-The mobile and web applications provide intuitive, modern interfaces for project management:
-
-- **Login & Registration**: Email-based authentication with validation
-- **Projects Dashboard**: Centralized grid view of all construction projects
-- **Project Details**: Comprehensive project information, progress metrics, and documentation
-- **Image Gallery**: Organized media upload and browsing interface
-- **Profile Management**: User settings and account configuration
-
-### Seller Dashboard
-
-The web application dashboard delivers real-time progress metrics:
-
-- **Project Overview**: Summary cards with project status and completion percentages
-- **Progress Charts**: Visual representation of construction metrics over time
-- **Image Analysis Results**: Detailed detection results with annotations
-- **Export Controls**: CSV download and report generation
-
 ### Database Structure
 
 **Core Tables**:
